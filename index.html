@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Haja Clean Facilities Services | Excelência em Limpeza Profissional</title>
+  <meta name="description" content="A Haja Clean Facilities oferece soluções completas em limpeza profissional, com equipe especializada, tecnologia moderna e alto padrão sanitário." />
+  <link rel="stylesheet" href="/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Background Canvas for generic fluid effects (optional, kept simple for CSS) -->
+  <div class="global-noise"></div>
+
+  <!-- Header for Desktop (Logo anchors here on scroll) -->
+  <header id="main-header">
+     <div class="header-container">
+        <!-- Logo target position -->
+        <div id="header-logo-target"></div>
+        
+        <nav class="desktop-nav">
+           <a href="#quem-somos" class="nav-link">Quem Somos</a>
+           <a href="#servicos" class="nav-link">Serviços</a>
+           <a href="#contato" class="nav-link">Contato</a>
+           <button class="btn btn-primary btn-sm">Orçamento</button>
+        </nav>
+     </div>
+  </header>
+
+  <!-- Floating animated logo. Starts center, moves to header -->
+  <div id="logo-container" class="floating-logo-wrapper">
+    <div class="logo-inner">
+       <img src="/logo.svg" alt="Haja Clean Facilities Services Logo" id="main-logo" onerror="this.src='https://placehold.co/400x150/10554A/FFFFFF/png?text=HAJA+CLEAN+FACILITIES+SERVICES'" />
+    </div>
+  </div>
+
+  <main>
+      <!-- Hero Section -->
+      <section id="hero" class="im-section hero-section">
+        <div class="parallax-bg hero-bg"></div>
+        <div class="parallax-overlay"></div>
+        
+        <div class="hero-content container text-center">
+           <!-- Placeholder to keep layout space for the absolute logo -->
+           <div class="logo-placeholder"></div>
+           
+           <h1 class="hero-title mt-4 fade-up">Excelência em Limpeza <br/><span class="text-coral">Profissional</span> e Facilities</h1>
+           <p class="hero-subtitle fade-up delay-1">Sofisticação, tecnologia e alto padrão sanitário para o seu negócio. Uma experiência corporativa premium.</p>
+           
+           <div class="hero-actions fade-up delay-2">
+             <button class="btn btn-primary btn-lg">Solicitar Orçamento</button>
+             <button class="btn btn-glass btn-lg">Nossas Soluções</button>
+           </div>
+        </div>
+
+        <div class="scroll-indicator fade-up delay-3">
+           <div class="mouse"></div>
+           <span>Role para descobrir</span>
+        </div>
+      </section>
+
+      <!-- Quem Somos Section -->
+      <section id="quem-somos" class="im-section panel-light pb-0">
+         <div class="container split-layout">
+            <div class="split-left">
+              <div class="badge fade-up">Nossa Essência</div>
+              <h2 class="section-title fade-up">Soluções Completas em<br/>Limpeza <span class="text-green">Profissional</span></h2>
+              <p class="section-text text-neutral fade-up delay-1">
+                A <strong>Haja Clean Facilities</strong> oferece soluções completas em limpeza profissional, com equipe especializada, tecnologia moderna e alto padrão sanitário. Elevamos o nível do seu ambiente corporativo com eficiência e pontualidade incomparáveis.
+              </p>
+              <div class="fade-up delay-2 mt-4">
+                 <button class="btn btn-outline btn-lg">Conheça nossa história</button>
+              </div>
+            </div>
+            
+            <div class="split-right cards-grid">
+               <!-- Cards -->
+               <div class="info-card stagger-card">
+                 <div class="card-icon glass-icon">👨‍💼</div>
+                 <h3>Equipe Especializada</h3>
+                 <p>Profissionais qualificados, treinados e uniformizados para atendimento VIP corporativo.</p>
+               </div>
+               <div class="info-card stagger-card mt-card">
+                 <div class="card-icon glass-icon">🧪</div>
+                 <h3>Produtos Profissionais</h3>
+                 <p>Insumos certificados de alta performance e equipamentos com tecnologia de ponta.</p>
+               </div>
+               <div class="info-card stagger-card">
+                 <div class="card-icon glass-icon">✨</div>
+                 <h3>Alto Padrão Sanitário</h3>
+                 <p>Protocolos rigorosos de desinfecção para garantir saúde e bem-estar em todos os ambientes.</p>
+               </div>
+               <div class="info-card stagger-card mt-card">
+                 <div class="card-icon glass-icon">🤝</div>
+                 <h3>Atendimento Personalizado</h3>
+                 <p>Planos e soluções modulares e sob medida para a necessidade exclusiva do seu segmento.</p>
+               </div>
+            </div>
+         </div>
+      </section>
+
+      <!-- Preparação para expansão futura -->
+      <section class="im-section banner-transition">
+          <div class="parallax-bg-2"></div>
+      </section>
+
+      <section id="servicos" class="im-section panel-dark text-center flex-center relative overflow-hidden">
+         <div class="glow-orb orb-1"></div>
+         <div class="glow-orb orb-2"></div>
+         <div class="container z-index-1">
+           <div class="badge glass-badge fade-up mb-2">Estrutura Pronta</div>
+           <h2 class="section-title text-white fade-up">Catálogo Dinâmico em Breve</h2>
+           <p class="section-text text-light fade-up delay-1 mx-auto max-w-600">
+             Módulos para Serviços, Antes e Depois, Segmentos e Depoimentos já estão previstos no design system imersivo.
+           </p>
+         </div>
+      </section>
+
+      <footer class="footer panel-light pt-5 pb-4">
+         <div class="container">
+            <div class="split-layout">
+               <div>
+                  <h4 class="text-green mb-2">Haja Clean Facilities</h4>
+                  <p class="text-neutral">Excelência em Limpeza Profissional e Facilities. Do corporativo ao industrial, entregando o mais alto padrão sanitário.</p>
+               </div>
+               <div class="text-center">
+                  <p class="text-neutral mb-2">© 2026 Haja Clean Facilities Services. <br/>Todos os direitos reservados.</p>
+                  <p class="text-neutral small">Design Imersivo Premium</p>
+               </div>
+            </div>
+         </div>
+      </footer>
+
+  </main>
+
+  <!-- Floating Whats App -->
+  <a href="#" class="whatsapp-float hover-scale" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor">
+       <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/>
+    </svg>
+  </a>
+
+  <!-- JS will setup GSAP, ScrollTrigger, Smooth Scrolling -->
+  <script type="module" src="/main.js"></script>
+</body>
+</html>
